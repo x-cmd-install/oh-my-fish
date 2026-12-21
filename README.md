@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,436 · **Forks**: 803 · **Open issues**: 526 · **Contributors**: 200
+- **Stars**: 11,433 · **Forks**: 803 · **Open issues**: 526 · **Contributors**: 200
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 90d | 2026-09-21 | 0 | 1 | 4 | 1 | 1 | 1 |
-| last180d | 2026-06-23 | 0 | 3 | 8 | 1 | 1 | 4 |
-| 360d | 2025-12-25 | 1 | 5 | 8 | 2 | 1 | 13 |
-| last720d | 2024-12-30 | 1 | 11 | 8 | 6 | 1 | 19 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 1 | 1 | 1 | 0 |
+| 90d | 2026-09-22 | 0 | 1 | 4 | 1 | 1 | 1 |
+| last180d | 2026-06-24 | 0 | 3 | 8 | 1 | 1 | 4 |
+| 360d | 2025-12-26 | 1 | 5 | 8 | 2 | 1 | 13 |
+| last720d | 2024-12-31 | 1 | 11 | 8 | 6 | 1 | 19 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for oh-my-fish lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:42:34Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:22:26Z._
