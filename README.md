@@ -24,16 +24,6 @@ Total: **2,900** lines of code across **138** files in the top 5 languages.
 | Svg | 1 | 0 | 0 | 1 |
 | Markdown | 0 | 5,079 | 2,842 | 28 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.8 / 10**
-
-Lowest-scoring checks:
-
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/oh-my-fish/oh-my-fish>
@@ -46,7 +36,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,432 · **Forks**: 801 · **Open issues**: 526 · **Contributors**: 200
+- **Stars**: 11,434 · **Forks**: 800 · **Open issues**: 526 · **Contributors**: 200
 
 ## Totals (cumulative)
 
@@ -56,12 +46,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 90d | 2026-09-25 | 0 | 1 | 4 | 1 | 1 | 1 |
-| last180d | 2026-06-27 | 0 | 3 | 8 | 1 | 1 | 4 |
-| 360d | 2025-12-29 | 1 | 5 | 8 | 2 | 1 | 13 |
-| last720d | 2025-01-03 | 1 | 11 | 8 | 6 | 1 | 19 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 1 | 1 | 1 | 0 |
+| 90d | 2026-09-26 | 0 | 1 | 4 | 1 | 1 | 1 |
+| last180d | 2026-06-28 | 0 | 3 | 8 | 1 | 1 | 4 |
+| 360d | 2025-12-30 | 1 | 5 | 8 | 2 | 1 | 13 |
+| last720d | 2025-01-04 | 1 | 11 | 8 | 6 | 1 | 19 |
 
 ## Improve this data
 
@@ -72,4 +62,4 @@ Install metadata for oh-my-fish lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:05:11Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:37Z._

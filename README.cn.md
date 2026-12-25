@@ -24,16 +24,6 @@ x install oh-my-fish
 | Svg | 1 | 0 | 0 | 1 |
 | Markdown | 0 | 5,079 | 2,842 | 28 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4.8 / 10**
-
-评分最低的几项:
-
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/oh-my-fish/oh-my-fish>
@@ -46,7 +36,7 @@ x install oh-my-fish
 
 ## 流行度
 
-- **Star**: 11,432 · **Fork**: 801 · **开放 issue**: 526 · **贡献者**: 200
+- **Star**: 11,434 · **Fork**: 800 · **开放 issue**: 526 · **贡献者**: 200
 
 ## 累计统计
 
@@ -56,12 +46,12 @@ x install oh-my-fish
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 90d | 2026-09-25 | 0 | 1 | 4 | 1 | 1 | 1 |
-| last180d | 2026-06-27 | 0 | 3 | 8 | 1 | 1 | 4 |
-| 360d | 2025-12-29 | 1 | 5 | 8 | 2 | 1 | 13 |
-| last720d | 2025-01-03 | 1 | 11 | 8 | 6 | 1 | 19 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 1 | 1 | 1 | 0 |
+| 90d | 2026-09-26 | 0 | 1 | 4 | 1 | 1 | 1 |
+| last180d | 2026-06-28 | 0 | 3 | 8 | 1 | 1 | 4 |
+| 360d | 2025-12-30 | 1 | 5 | 8 | 2 | 1 | 13 |
+| last720d | 2025-01-04 | 1 | 11 | 8 | 6 | 1 | 19 |
 
 ## 改进这些数据
 
@@ -72,4 +62,4 @@ oh-my-fish 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:05:11Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:24:37Z._
