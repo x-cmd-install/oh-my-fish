@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,433 · **Forks**: 800 · **Open issues**: 526 · **Contributors**: 200
+- **Stars**: 11,434 · **Forks**: 800 · **Open issues**: 526 · **Contributors**: 200
 
 ## Totals (cumulative)
 
@@ -56,20 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 4 | 1 | 1 | 0 |
-| last180d | 2026-07-02 | 0 | 3 | 8 | 1 | 1 | 4 |
-| 360d | 2026-01-03 | 1 | 5 | 8 | 2 | 1 | 13 |
-| last720d | 2025-01-08 | 1 | 11 | 8 | 6 | 1 | 19 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/oh-my-fish). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `8` | ✅ latest |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 1 | 1 | 1 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 4 | 1 | 1 | 0 |
+| last180d | 2026-07-03 | 0 | 3 | 8 | 1 | 1 | 4 |
+| 360d | 2026-01-04 | 1 | 5 | 8 | 1 | 1 | 13 |
+| last720d | 2025-01-09 | 1 | 11 | 8 | 6 | 1 | 19 |
 
 ## Improve this data
 
@@ -80,4 +72,4 @@ Install metadata for oh-my-fish lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:45Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:16:00Z._
