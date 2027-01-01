@@ -26,12 +26,12 @@ Total: **2,900** lines of code across **138** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.8 / 10**
+Overall score: **4.4 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,433 · **Forks**: 800 · **Open issues**: 526 · **Contributors**: 200
+- **Stars**: 11,430 · **Forks**: 800 · **Open issues**: 526 · **Contributors**: 200
 
 ## Totals (cumulative)
 
@@ -56,20 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 4 | 1 | 1 | 0 |
-| last180d | 2026-07-04 | 0 | 3 | 8 | 1 | 1 | 4 |
-| 360d | 2026-01-05 | 1 | 5 | 8 | 1 | 1 | 13 |
-| last720d | 2025-01-10 | 1 | 11 | 8 | 6 | 1 | 19 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/oh-my-fish). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `8` | ✅ latest |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 1 | 1 | 1 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 3 | 1 | 1 | 0 |
+| last180d | 2026-07-05 | 0 | 3 | 8 | 1 | 1 | 4 |
+| 360d | 2026-01-06 | 1 | 5 | 8 | 1 | 1 | 13 |
+| last720d | 2025-01-11 | 1 | 11 | 8 | 6 | 1 | 19 |
 
 ## Improve this data
 
@@ -80,4 +72,4 @@ Install metadata for oh-my-fish lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:20:38Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:20Z._
