@@ -7,7 +7,7 @@ about:
   latestVersion: "v8"
   latestRelease: "v8"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:39:00Z
+  collectedAt: 2027-01-02T07:16:24Z
 timeline:
   created: 2015-09-03
   lastCommit: 2026-09-30
@@ -28,7 +28,7 @@ language:
 totalBytes: 103606
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -36,7 +36,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 1
@@ -44,7 +44,7 @@ recent:
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 3
@@ -52,7 +52,7 @@ recent:
     openIssue: 1
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 3
     openPR: 8
@@ -60,7 +60,7 @@ recent:
     openIssue: 1
     commit: 4
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 1
     mergedPR: 5
     openPR: 8
@@ -68,7 +68,7 @@ recent:
     openIssue: 1
     commit: 13
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 1
     mergedPR: 11
     openPR: 8
@@ -84,7 +84,7 @@ total:
   commit: 1817
 ---
 path: /home/runner/.x-repo/github.com/oh-my-fish/oh-my-fish
-collectedAt: 2027-01-01T07:39:01Z
+collectedAt: 2027-01-02T07:16:24Z
 loc:
   Fish:
     code: 2700
